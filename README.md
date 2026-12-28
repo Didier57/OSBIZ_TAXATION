@@ -4,6 +4,11 @@ OSBIZ TAXATION est une application Windows qui **centralise et analyse les appel
 
 Elle récupère automatiquement les journaux d'appels (CDR) de chaque site, les enregistre dans une base locale, puis offre une large gamme d'outils pour les consulter, les analyser, les rapporter et les partager — en local comme sur le réseau.
 
+## Prérequis techniques
+
+- **Windows 10 / 11 (64 bits)**. L'exécutable est publié en mode autonome : le runtime **.NET 10** est embarqué, aucune installation séparée n'est nécessaire.
+- **WebView2 Runtime** requis uniquement pour les imports depuis l'interface web de la centrale (généralement déjà présent sur Windows 10/11 ; l'application propose un lien de téléchargement s'il est absent).
+
 ---
 
 ## Récupération et stockage des appels
